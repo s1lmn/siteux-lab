@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="270" viewBox="0 0 360 270">
+<path fill="#e1b979" d="M0 0h360v270H0z"/><path d="M0 222h360M0 230h360M0 238h360M0 246h360M0 254h360" stroke="#9d512d" stroke-opacity=".22"/><circle cx="270" cy="76" r="55" fill="#f7e7c7" opacity=".48"/><ellipse cx="180" cy="228" rx="94" ry="16" fill="#6e4933" opacity=".34"/>
+<g transform="translate(111 26)"><path d="M9 0h126l9 21 1 173-15 17H0V20z" fill="#6e4933" stroke="#42281f" stroke-width="2"/><path d="M135 0l11 22-1 172-10 14V0z" fill="#322821" opacity=".48"/><path d="M7 6h124M5 11h127M5 15h127M6 198h126M6 203h126" stroke="#f7e7c7" stroke-opacity=".36"/>
+<path d="M12 30h115v147H12z" fill="#f7e7c7"/><path d="M12 115q22-18 54 0t61-8v70H12z" fill="#9d512d"/><path d="M12 151q22-20 55-2 31 16 60-6v34H12z" fill="#6e4933"/>
+<text x="21" y="62" font-family="Georgia,serif" font-size="23" letter-spacing="-2" fill="#30241e">Берег</text><text x="22" y="79" font-family="monospace" font-size="12" font-weight="bold" fill="#30241e">ТЁПЛЫЙ</text><text x="22" y="94" font-family="monospace" font-size="12" font-weight="bold" fill="#30241e">БЕРЕГ</text><text x="22" y="166" fill="#f7e7c7" font-family="monospace" font-size="8" letter-spacing="1">250 г / ЗЕРНО</text></g>
+<text x="329" y="246" text-anchor="end" font-family="monospace" font-size="12" fill="#6e4933">02 / 04</text></svg>

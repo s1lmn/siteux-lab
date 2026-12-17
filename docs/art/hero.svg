@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="460" viewBox="0 0 720 460">
+<defs><pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M0 26V0h26" fill="none" stroke="#74322d" stroke-opacity=".27"/></pattern><pattern id="rib" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 0v5" stroke="#fef0d7" stroke-opacity=".28"/></pattern></defs>
+<path fill="#d77d67" d="M0 0h720v460H0z"/><path fill="url(#grid)" d="M0 0h720v460H0z"/>
+<path d="M0 400c140-23 204-16 303 5s184 28 417-4v59H0z" fill="#ab5548"/>
+<circle cx="550" cy="142" r="95" fill="#eea680"/><circle cx="550" cy="142" r="115" fill="none" stroke="#f4b790"/>
+<path d="M92 344c46-9 85-65 107-139s28-83 58-126M185 255c-14-25-37-44-78-53m79 52c26-42 54-57 96-63M210 186c-17-33-36-46-55-53m53 50c31-3 72-37 75-66M237 112c-16-16-21-26-20-62" stroke="#2c4030" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M180 248c-53 20-80-2-102-60 39 5 80 20 102 60Zm8 15c33-68 82-80 121-78-31 50-65 80-121 78Zm27-81c-41-16-56-36-62-64 30 3 49 19 62 64Zm13-5c1-39 27-60 64-71-14 40-33 62-64 71Zm10-65c-24-11-33-33-23-76 21 22 32 41 23 76Zm15-24c-9-24 0-48 24-64 6 22 2 44-24 64Z" fill="#2c4030"/>
+<g fill="#8f342b" stroke="#f4a683" stroke-width="2"><circle cx="178" cy="274" r="12"/><circle cx="188" cy="293" r="11"/><circle cx="199" cy="278" r="12"/><circle cx="210" cy="212" r="11"/><circle cx="220" cy="228" r="11"/><circle cx="219" cy="146" r="10"/></g>
+<ellipse cx="433" cy="397" rx="209" ry="25" fill="#793c31" opacity=".66"/>
+<g transform="translate(260 57) rotate(-8 165 166)">
+<path d="M29 12h211l18 37 2 285-41 26-197-4-7-28L13 48z" fill="#2f443b" stroke="#192e27" stroke-width="3"/><path d="m240 12 37 45-17 277-21-19z" fill="#192d25"/><path d="M15 22h230l9 23H13z" fill="url(#rib)"/><path d="M24 64h224l-9 238H24z" fill="#ede2c6"/>
+<path d="M49 148c63-18 83 36 141 0 31-20 41-24 45-24v100H48z" fill="#d07159" transform="translate(0 28)"/><path d="M49 198c65-33 60 41 126 21 38-11 45-20 60-27v62H49z" fill="#a54635"/><path d="M49 247c63-17 65 34 134 8 34-13 42-19 52-28v58H49z" fill="#56352c"/>
+<text x="51" y="119" font-family="Georgia,serif" font-size="54" letter-spacing="-6" fill="#28392e">Берег</text><text x="53" y="137" font-family="monospace" font-size="9" letter-spacing="3" fill="#28392e">СВЕТЛАЯ ОБЖАРКА</text><circle cx="200" cy="147" r="13" fill="#a7362e"/><path d="M24 314h216l-7 24H30z" fill="url(#rib)"/>
+</g>
+<text x="686" y="432" text-anchor="end" font-family="monospace" font-size="10" letter-spacing="2" fill="#ffead0">250 г / ЗЕРНО</text>
+</svg>

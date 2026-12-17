@@ -1,0 +1,57 @@
+{
+  "before": {
+    "axe": "4.10.3",
+    "violations": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": [
+          [
+            "#nav-catalog"
+          ],
+          [
+            "#nav-delivery"
+          ],
+          [
+            "article[data-product=\"nord\"] > .meta"
+          ],
+          [
+            "article[data-product=\"breg\"] > .meta"
+          ],
+          [
+            "article[data-product=\"maya\"] > .meta"
+          ],
+          [
+            "article[data-product=\"kosa\"] > .meta"
+          ]
+        ]
+      },
+      {
+        "id": "select-name",
+        "impact": "critical",
+        "nodes": [
+          [
+            "#slot"
+          ]
+        ]
+      }
+    ],
+    "incomplete_ids": [
+      "color-contrast"
+    ]
+  },
+  "after": {
+    "axe": "4.10.3",
+    "violations": [],
+    "incomplete_ids": [
+      "color-contrast"
+    ]
+  },
+  "studio": {
+    "axe": "4.10.3",
+    "violations": [],
+    "incomplete_ids": [
+      "color-contrast"
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<meta name="description" content="Берег: учебный интернет-магазин кофе. Тестовые заказы не отправляются.">
+<title>Берег · Кофе светлой обжарки</title><link rel="icon" href="art/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="store.css"><script src="store.js" defer></script></head>
+<body><a class="skip" href="#main">К содержанию</a>
+<div class="notice">Учебный магазин · доставки и списаний нет</div>
+<header class="wrap mast"><a href="#main" class="logo"><span aria-hidden="true">⌁</span> Берег</a><nav aria-label="Навигация по магазину"><a id="nav-catalog" href="#catalog">Выбрать кофе</a><a id="nav-delivery" href="#delivery">Доставка</a><a href="#basket" id="nav-basket">Корзина <span id="top-count">0</span></a></nav></header>
+<main id="main">
+<section class="wrap intro">
+<div class="intro-text"><p class="eyebrow"><span></span> КОФЕ ИЗ НЕБОЛЬШИХ ПАРТИЙ</p><h1>Кофе под ваш<br>способ заваривания.</h1><p class="lead">Ягодный для фильтра, шоколадный для эспрессо. Выберите пачку по вкусу и способу, которым завариваете дома.</p><a id="hero-cta" class="button" href="#catalog">Выбрать кофе</a></div>
+<img src="art/hero.svg" width="720" height="460" alt="Пакет кофе и ветка кофейного дерева на коралловом фоне" fetchpriority="high">
+</section>
+<section class="wrap section" id="catalog">
+<div class="section-head"><div><p class="eyebrow"><span></span> В НАЛИЧИИ В ДЕМО</p><h2>Зёрна на каждый день</h2></div><div class="filter"><label for="brew">Как завариваете?</label><select id="brew"><option value="all">Любым способом</option><option value="filter">Фильтр / воронка</option><option value="espresso">Эспрессо</option></select></div></div>
+<p id="catalog-status" class="sr" role="status"></p><div class="catalog" id="products"></div>
+<span id="catalog-feedback" role="status" class="feedback"></span>
+</section>
+<section class="wrap section delivery" id="delivery"><div><p class="eyebrow"><span></span> ПОЛУЧЕНИЕ</p><h2>Доставка и самовывоз</h2></div><div><p><strong>Самовывоз:</strong> 0 ₽. <strong>Курьер:</strong> 290 ₽, бесплатно для корзины от 2 500 ₽.</p><p>Это тарифы учебного магазина. В демо никто не связывается с вами и не отправляет товары.</p></div></section>
+<div class="wrap purchase">
+<section class="section" id="basket"><div class="section-head"><div><p class="eyebrow"><span></span> ВАШ ВЫБОР</p><h2>Корзина</h2></div><button type="button" class="quiet" id="clear" hidden>Очистить корзину</button></div><p class="empty" id="empty">В корзине пусто. <a href="#catalog">Вернуться к выбору</a></p><div id="order-summary" hidden><div id="cart-items"></div><fieldset id="basket-delivery"><legend>Как получить заказ?</legend><label><input type="radio" name="basket-delivery" value="pickup" checked> Самовывоз · 0 ₽</label><label><input type="radio" name="basket-delivery" value="courier"> Курьер · 290 ₽ / бесплатно от 2 500 ₽</label></fieldset><dl class="totals"><div><dt>Товары</dt><dd id="subtotal"></dd></div><div id="shipping-line"><dt>Доставка</dt><dd id="shipping"></dd></div><div class="total"><dt>Итого</dt><dd id="total"></dd></div></dl><a id="next" class="button" href="#checkout">Перейти к оформлению</a></div></section>
+<section class="section" id="checkout"><p class="eyebrow"><span></span> ДЕМО-ЗАКАЗ</p><h2 id="checkout-title" tabindex="-1">Оформление</h2><p id="checkout-hint">Укажите <strong>DEMO</strong> и выберите интервал. Не вводите реальные данные. Форма ничего не отправляет.</p><p id="confirm-total" hidden></p>
+<form id="checkout-form" novalidate>
+<fieldset id="checkout-fields" disabled><legend class="sr">Параметры тестового заказа</legend>
+<fieldset id="checkout-delivery" hidden><legend>Получение</legend><label><input type="radio" name="checkout-delivery" value="pickup" checked> Самовывоз</label><label><input type="radio" name="checkout-delivery" value="courier"> Курьер</label></fieldset>
+<div class="field"><label class="field-label" for="buyer">Код покупателя</label><input id="buyer" maxlength="24" type="text" placeholder="DEMO" autocomplete="off" spellcheck="false" aria-describedby="buyer-error" required><p class="error" id="buyer-error" hidden>Введите тестовый код DEMO.</p></div>
+<div class="field"><label class="field-label" for="slot">Интервал получения</label><select id="slot" required aria-describedby="slot-error"><option value="">Не выбран</option><option value="am">Демо-день · 10:00–13:00</option><option value="pm">Демо-день · 17:00–20:00</option></select><p class="error" id="slot-error" hidden>Выберите любой тестовый интервал.</p></div>
+<button class="button" type="submit" id="submit">Подтвердить демо-заказ</button>
+</fieldset></form>
+<div id="confirmation" class="confirmation" hidden><h3 tabindex="-1">Тестовый заказ создан</h3><p id="receipt"></p><p>Подтверждение существует только на этой странице. Списаний и отправки нет.</p><a href="#catalog" id="restart">Собрать новый заказ</a></div></section>
+</div></main>
+<footer><div class="wrap footer"><a href="#main">⌁ Берег</a><span>Учебная витрина SiteUX Lab</span><a href="./">К сравнению</a></div></footer>
+</body></html>
