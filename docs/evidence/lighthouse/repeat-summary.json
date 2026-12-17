@@ -1,0 +1,119 @@
+{
+  "scenario": "Initial navigation to the empty local storefront, before placing any item.",
+  "runs_per_configuration": 1,
+  "data_type": "Simulated lab environment, not field data or a conversion study.",
+  "reports": [
+    {
+      "variant": "before",
+      "mode": "mobile",
+      "lighthouse": "13.9.0",
+      "chrome": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+      "recorded_utc": "2026-12-17T20:37:14.004Z",
+      "viewport": {
+        "width": 412,
+        "height": 823,
+        "deviceScaleFactor": 1.75
+      },
+      "throttling_method": "simulate",
+      "scores": {
+        "performance": 77,
+        "accessibility": 91,
+        "best-practices": 100,
+        "seo": 92
+      },
+      "metrics": {
+        "fcp_ms": 755.74,
+        "lcp_ms": 905.74,
+        "tbt_ms": 0,
+        "cls": 0.6278114413863382,
+        "speed_index_ms": 755.74,
+        "transfer_bytes": 32606
+      },
+      "warnings": []
+    },
+    {
+      "variant": "after",
+      "mode": "mobile",
+      "lighthouse": "13.9.0",
+      "chrome": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+      "recorded_utc": "2026-12-17T20:37:20.072Z",
+      "viewport": {
+        "width": 412,
+        "height": 823,
+        "deviceScaleFactor": 1.75
+      },
+      "throttling_method": "simulate",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 92
+      },
+      "metrics": {
+        "fcp_ms": 755.277,
+        "lcp_ms": 905.277,
+        "tbt_ms": 0,
+        "cls": 0,
+        "speed_index_ms": 755.277,
+        "transfer_bytes": 32606
+      },
+      "warnings": []
+    },
+    {
+      "variant": "before",
+      "mode": "desktop",
+      "lighthouse": "13.9.0",
+      "chrome": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+      "recorded_utc": "2026-12-17T20:37:25.997Z",
+      "viewport": {
+        "width": 1350,
+        "height": 940,
+        "deviceScaleFactor": 1
+      },
+      "throttling_method": "simulate",
+      "scores": {
+        "performance": 89,
+        "accessibility": 91,
+        "best-practices": 100,
+        "seo": 92
+      },
+      "metrics": {
+        "fcp_ms": 201.97899999999998,
+        "lcp_ms": 241.97899999999998,
+        "tbt_ms": 0,
+        "cls": 0.2241644425201525,
+        "speed_index_ms": 201.97899999999998,
+        "transfer_bytes": 32606
+      },
+      "warnings": []
+    },
+    {
+      "variant": "after",
+      "mode": "desktop",
+      "lighthouse": "13.9.0",
+      "chrome": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+      "recorded_utc": "2026-12-17T20:37:31.708Z",
+      "viewport": {
+        "width": 1350,
+        "height": 940,
+        "deviceScaleFactor": 1
+      },
+      "throttling_method": "simulate",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 92
+      },
+      "metrics": {
+        "fcp_ms": 203.368,
+        "lcp_ms": 243.368,
+        "tbt_ms": 0,
+        "cls": 0.03890654253304574,
+        "speed_index_ms": 203.368,
+        "transfer_bytes": 32606
+      },
+      "warnings": []
+    }
+  ]
+}

@@ -28,6 +28,29 @@ python3 tools/serve.py
 
 Замеры из Chromium 158, 390×844, локальный HTTP, 11 новых контекстов для каждой версии. Медианный объём передачи один и тот же: см. [сырые замеры](docs/evidence/measurements.json). Время готовности DOM не выдаём за ускорение на боевом сайте. Это не пользовательское исследование, не коммерческий опыт и не маркетинговый прогноз. Axe проверяет только автоматизируемые правила; в [выводе axe](docs/evidence/axe-results.json) отмечены пункты ручной проверки, полной сертификации WCAG нет.
 
+## Lighthouse: четыре исходных отчёта
+
+Аудит начальной загрузки пустой витрины: Lighthouse 13.9.0, Chromium 158, чистый браузерный профиль на запуск, стандартные пресеты mobile (412×823) и desktop (1350×940), локальный HTTP.
+
+| Режим | Производительность, до → после | Доступность, до → после | Полные HTML-отчёты |
+| --- | ---: | ---: | --- |
+| Мобильный | 100 → 100 | 91 → 100 | [До](docs/evidence/lighthouse/before-mobile.html) · [После](docs/evidence/lighthouse/after-mobile.html) |
+| Десктопный | 89 → 100 | 91 → 100 | [До](docs/evidence/lighthouse/before-desktop.html) · [После](docs/evidence/lighthouse/after-desktop.html) |
+
+В сохранённом десктопном прогоне CLS снизился с 0,224 до 0,039. Объём передачи не изменился: 32 606 байт во всех четырёх прогонах. Во втором прогоне десктопные оценки повторились; на мобильном оценка исходной версии изменилась со 100 до 77 из-за сдвига при загрузке, улучшенная снова получила 100. Это наблюдение из лаборатории, а не полевые Core Web Vitals. SEO 92/100 у обеих версий: строгая CSP не позволила локальному Lighthouse проверить `robots.txt`; это не проверка индексации размещённого сайта. Аудит Lighthouse охватывает стартовый экран, не форму оформления; её отдельно проверяет Playwright + axe.
+
+[JSON-сводка](docs/evidence/lighthouse/summary.json) · [Сводка повторного прогона](docs/evidence/lighthouse/repeat-summary.json) · [Все отчёты и исходные LHR](docs/evidence/lighthouse/) · [Документация Lighthouse](https://github.com/GoogleChrome/lighthouse/blob/main/docs/readme.md).
+
+Повторить на Node.js 24+ с установленным Chrome или Chromium:
+
+```bash
+npm --prefix tools/lighthouse ci --ignore-scripts
+npm --prefix tools/lighthouse run audit
+# При необходимости задайте CHROME_PATH=/путь/к/chrome
+```
+
+Сценарий запускает свою локальную витрину, не проверяет сторонние сайты. По умолчанию отчёты попадают в `docs/evidence/lighthouse/`; иной каталог можно указать в `SITEUX_LH_OUTPUT`. GitHub Actions сохраняет свежий артефакт `siteux-lighthouse-reports`.
+
 ## Скриншоты
 
 ![Рабочая лаборатория сравнения](docs/evidence/studio-desktop.png)

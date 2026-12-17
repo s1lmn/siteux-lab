@@ -1,0 +1,29 @@
+name: Lighthouse evidence
+on:
+  push:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: tools/lighthouse/package-lock.json
+      - run: npm --prefix tools/lighthouse ci --ignore-scripts --no-audit --no-fund
+      - name: Audit the two local storefronts
+        run: |
+          export CHROME_PATH="$(command -v google-chrome)"
+          "$CHROME_PATH" --version
+          export SITEUX_LH_OUTPUT="$RUNNER_TEMP/siteux-lighthouse"
+          npm --prefix tools/lighthouse run audit
+      - uses: actions/upload-artifact@v4
+        with:
+          name: siteux-lighthouse-reports
+          path: ${{ runner.temp }}/siteux-lighthouse/
+          if-no-files-found: error

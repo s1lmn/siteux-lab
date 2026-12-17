@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<meta name="description" content="Оригинальные отчёты Lighthouse по двум версиям демонстрационной витрины SiteUX Lab.">
+<title>Отчёты Lighthouse · SiteUX Lab</title><link rel="icon" href="../../art/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../studio.css"></head>
+<body><a class="skip" href="#main">К содержанию</a>
+<header><div class="wrap mast"><a class="brand" href="../../"><span>◩</span> SiteUX Lab</a><nav aria-label="Материалы"><a href="../client-report.pdf">Клиентский отчёт PDF</a></nav></div></header>
+<main id="main">
+<section class="hero wrap"><div><p class="eyebrow">ДОКАЗАТЕЛЬСТВА / 04 ОТЧЁТА</p><h1>Снимок загрузки витрины.</h1><p class="intro">Lighthouse 13.9.0, Chromium 158, чистый браузерный профиль на запуск. Сетевой профиль эмулируется. Проверялась пустая витрина, не корзина и не поведение реальных покупателей.</p></div><div class="ticket"><p>КОНФИГУРАЦИЯ</p><div><span>01</span> Телефон · 412×823 CSS px</div><div><span>02</span> Десктоп · 1350×940 CSS px</div><small>Локальная лаборатория, 17 декабря 2026 г. Для прочтения отчёта сеть не нужна.</small></div></section>
+<section class="measures section"><div class="wrap"><p class="eyebrow">ОСНОВНОЙ ПРОГОН</p><h2>До и после</h2><div class="measure-scroll"><table><caption>Оценки из 100 и оригинальные отчёты</caption><thead><tr><th scope="col">Режим</th><th scope="col">Производительность</th><th scope="col">Доступность</th><th scope="col">Доказательства</th></tr></thead><tbody>
+<tr><th scope="row">Телефон, до</th><td>100</td><td>91</td><td><a href="before-mobile.html">HTML</a> · <a href="before-mobile.json">JSON</a></td></tr>
+<tr><th scope="row">Телефон, после</th><td>100</td><td>100</td><td><a href="after-mobile.html">HTML</a> · <a href="after-mobile.json">JSON</a></td></tr>
+<tr><th scope="row">Десктоп, до</th><td>89</td><td>91</td><td><a href="before-desktop.html">HTML</a> · <a href="before-desktop.json">JSON</a></td></tr>
+<tr><th scope="row">Десктоп, после</th><td>100</td><td>100</td><td><a href="after-desktop.html">HTML</a> · <a href="after-desktop.json">JSON</a></td></tr>
+</tbody></table></div><p class="helper">На десктопе CLS 0,224 → 0,039 в основном и повторном прогоне. В повторном прогоне мобильная оценка исходной витрины снизилась до 77 из-за сдвига при загрузке; улучшенная сохранила 100. Эти цифры не заменяют полевые Core Web Vitals и не доказывают рост конверсии.</p><div class="links"><a class="solid" href="summary.json">Сводка замеров</a><a href="repeat-summary.json">Сводка повторного прогона</a><a href="../../#measure">Вернуться к аудиту</a></div></div></section>
+</main><footer><div class="wrap"><strong>◩ SiteUX Lab</strong><span>Демо на вымышленных товарах</span><a href="../../">К сравнению</a></div></footer></body></html>
